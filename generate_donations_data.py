@@ -9,7 +9,7 @@ import csv
 donors = ["Local Farm A", "Grocery Partner A", "Community Food Drive", "Grocery Partner B", "Local Farm B"]
 
 # Create a range of product ids from 1-15, since there are 15 total products
-product_ids =list(range(1, 16))
+product_ids = list(range(1, 16))
 
 # Generate a random seed to we always produce the same donations
 random.seed(42)
